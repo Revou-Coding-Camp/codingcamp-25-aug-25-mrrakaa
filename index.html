@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">CompanyLogo</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#profile">Our Profile</a></li>
+                    <li><a href="#message">Message Us</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="container">
+            <div class="home-content">
+                <h1>Hi <span id="user-name">User</span>, Welcome To Our Website</h1>
+                <p>Kami adalah perusahaan yang berfokus pada pengembangan solusi digital inovatif untuk membantu bisnis Anda tumbuh dan berkembang di era digital.</p>
+                <a href="#message" class="btn">Hubungi Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile" class="profile">
+        <div class="container">
+            <h2 class="section-title">Our Profile</h2>
+            
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3>About Us</h3>
+                    <p>Kami adalah perusahaan teknologi yang didirikan pada tahun 2010 dengan fokus pada pengembangan solusi digital inovatif. Dengan pengalaman lebih dari 10 tahun, kami telah membantu ratusan bisnis meningkatkan efisiensi dan produktivitas mereka melalui teknologi.</p>
+                </div>
+                
+                <div class="about-card">
+                    <h3>Our Team</h3>
+                    <p>Tim kami terdiri dari para profesional di bidangnya masing-masing, termasuk software engineer, data scientist, UI/UX designer, dan project manager yang siap membantu mewujudkan ide-ide Anda menjadi kenyataan.</p>
+                </div>
+            </div>
+            
+            <div class="vision-mission">
+                <h3>Visi & Misi</h3>
+                <p><strong>Visi:</strong> Menjadi perusahaan teknologi terdepan yang memberikan solusi inovatif untuk transformasi digital di Indonesia.</p>
+                <p><strong>Misi:</strong></p>
+                <ul>
+                    <li>Mengembangkan produk dan layanan berkualitas tinggi yang memenuhi kebutuhan pelanggan</li>
+                    <li>Memberikan pengalaman pengguna yang luar biasa melalui desain yang intuitif dan fungsional</li>
+                    <li>Terus berinovasi dan mengikuti perkembangan teknologi terbaru</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message Section -->
+    <section id="message" class="message">
+        <div class="container">
+            <h2 class="section-title">Message Us</h2>
+            
+            <div class="form-container">
+                <div class="form-info">
+                    <h3>Informasi Kontak</h3>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Alamat</h4>
+                            <p>Jl. Teknologi No. 123, Jakarta</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Telepon</h4>
+                            <p>+62 21 1234 5678</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@company.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form">
+                    <form id="message-form">
+                        <div class="form-group">
+                            <label for="name">Nama</label>
+                            <input type="text" id="name" class="form-control" placeholder="Masukkan nama Anda">
+                            <div class="error" id="name-error">Nama harus diisi</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" class="form-control" placeholder="Masukkan email Anda">
+                            <div class="error" id="email-error">Email harus valid</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Nomor Telepon</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="Masukkan nomor telepon">
+                            <div class="error" id="phone-error">Nomor telepon harus valid</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message-text">Pesan</label>
+                            <textarea id="message-text" class="form-control" rows="5" placeholder="Tulis pesan Anda"></textarea>
+                            <div class="error" id="message-error">Pesan harus diisi</div>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">Kirim Pesan</button>
+                    </form>
+                    
+                    <div class="result" id="result">
+                        <h3>Pesan Terkirim</h3>
+                        <div class="result-content">
+                            <div class="result-item">
+                                <strong>Nama</strong>
+                                <span id="result-name"></span>
+                            </div>
+                            <div class="result-item">
+                                <strong>Email</strong>
+                                <span id="result-email"></span>
+                            </div>
+                            <div class="result-item">
+                                <strong>Nomor Telepon</strong>
+                                <span id="result-phone"></span>
+                            </div>
+                            <div class="result-item">
+                                <strong>Pesan</strong>
+                                <span id="result-message"></span>
+                            </div>
+                            <div class="result-item">
+                                <strong>Waktu</strong>
+                                <span id="result-time"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Company Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Font Awesome for icons -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
